@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Recognise capital and small A and B, then practise apple, axe, book and bag.">
+  <title>A or B? | Seashell Class</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/scripts/site.js" defer></script>
+  <script src="/letter-ab-game.js" defer></script>
+</head>
+<body>
+  <main class="activity-shell" id="main-content">
+    <header class="activity-heading">
+      <span class="eyebrow">Early phonics · Letters</span>
+      <h1>A or B?</h1>
+      <p>Meet capital and small A and B, learn four useful words and complete twelve quick matching rounds.</p>
+    </header>
+
+    <section id="ab-intro" class="activity-card" aria-labelledby="ab-intro-title">
+      <div class="ab-intro-heading">
+        <div>
+          <span class="tag tag--coral">Look and listen</span>
+          <h2 id="ab-intro-title">Meet the letter families</h2>
+          <p>Tap each card to hear its letters, sound and words.</p>
+        </div>
+        <span class="status-pill">12 rounds</span>
+      </div>
+
+      <div class="ab-family-grid">
+        <button class="ab-family ab-family--a" type="button" data-ab-say="A. a. Apple starts with A. Axe starts with A.">
+          <span class="ab-family__pair" aria-hidden="true"><b>A</b><b>a</b></span>
+          <strong>A says /a/</strong>
+          <span class="ab-family__words"><span>🍎 Apple</span><span>🪓 Axe</span></span>
+          <small><span aria-hidden="true">🔊</span> Tap to hear</small>
+        </button>
+        <button class="ab-family ab-family--b" type="button" data-ab-say="B. b. Book starts with B. Bag starts with B.">
+          <span class="ab-family__pair" aria-hidden="true"><b>B</b><b>b</b></span>
+          <strong>B says /b/</strong>
+          <span class="ab-family__words"><span>📖 Book</span><span>🎒 Bag</span></span>
+          <small><span aria-hidden="true">🔊</span> Tap to hear</small>
+        </button>
+      </div>
+
+      <div class="ab-primer">
+        <span aria-hidden="true">★</span>
+        <p><strong>How to play:</strong> choose one answer each round. A star is awarded when the correct answer is found on the first try.</p>
+      </div>
+      <div class="control-row"><button class="button button--coral" id="ab-start" type="button">Start the game →</button></div>
+    </section>
+
+    <section id="ab-game" class="activity-card" aria-labelledby="ab-question" hidden>
+      <div class="activity-toolbar">
+        <span id="ab-round">Round 1 of 12</span>
+        <span class="score-pill" id="ab-score">Stars: 0</span>
+      </div>
+      <div class="progress-track" aria-hidden="true"><div class="progress-track__bar" id="ab-progress"></div></div>
+
+      <div class="prompt-panel ab-prompt-panel">
+        <div class="ab-cue" id="ab-cue" aria-hidden="true"></div>
+        <h2 id="ab-question">Find capital A.</h2>
+        <p>Look carefully, then choose your answer.</p>
+        <div class="control-row"><button class="button button--light button--small" id="ab-hear" type="button">🔊 Hear the question</button></div>
+      </div>
+
+      <div class="ab-choice-grid" id="ab-choices" role="group" aria-label="Answer choices"></div>
+      <p class="feedback" id="ab-feedback" aria-live="polite"></p>
+      <div class="control-row"><button class="button button--coral" id="ab-next" type="button" hidden>Next round →</button></div>
+      <p class="ab-key-hint">Keyboard: press <kbd>1</kbd> or <kbd>2</kbd> to choose.</p>
+    </section>
+
+    <section id="ab-result" class="activity-card ab-result" aria-live="polite" hidden></section>
+  </main>
+</body>
+</html>
