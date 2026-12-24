@@ -276,3 +276,9 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
 }
+
+/* Guided home practice */
+.quick-start { scroll-margin-top: 98px; }
+.quick-start__next { display: block; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--ocean-900); font-size: 0.9rem; font-weight: 750; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+.quick-start__hero-game { align-self: center; padding: 8px 2px; }
